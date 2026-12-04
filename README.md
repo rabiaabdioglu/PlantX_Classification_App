@@ -21,6 +21,4 @@ I trained a CNN image classification model in Python (Keras, Google Colab) and c
 
 ## 🔗 [Youtube 2](https://youtu.be/juX7h2fOmwg)
 
-## 🔗 [Appstore](https://apps.apple.com/tr/app/plantx/id1665376372?l=tr)
-
 ## 🔗 [Colab](https://colab.research.google.com/drive/1RDkgMG_KoyjOqp3a3lv1EOZ0ki_BcMtu)
