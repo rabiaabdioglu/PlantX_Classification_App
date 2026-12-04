@@ -1,19 +1,21 @@
+<h1 align="center"> PlantX </h1>
 
-<h1 align="center"> PlantX  </h1>
+## :herb: Plant Identification App
 
-## :herb: Plant Classification App
+iOS app that identifies plants from a photo using an on-device image classification model.
 
-- I created and trained a pytorch model for clothing classification. I have developed an IOS application for model use. Users can create outfit, save and share.
-- UIKit
-- CoreData
-- CoreML
-- URLSession
-- CNN
-- Python
-- Keras
-- Image Picker
+### Features
+- Identify a plant from a photo (Vision + CoreML)
+- Plant details fetched from Wikipedia
+- Save results with location (Core Data, CoreLocation)
 
-##  ADDITIONAL LINKS  
+### Tech
+UIKit · Vision · CoreML · Core Data · CoreLocation · PhotosUI · WikipediaKit · XCTest
+
+### Model
+I trained a CNN image classification model in Python (Keras, Google Colab) and converted it to CoreML so it runs fully on the device. The training notebook is linked below and the project report is in this repo (`PlantX_Rapor.pdf`).
+
+## Links
 
 ## 🔗 [Youtube](https://www.youtube.com/watch?v=xlACRQ5wsac)
 
